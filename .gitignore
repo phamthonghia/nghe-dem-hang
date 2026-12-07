@@ -1,0 +1,11 @@
+*.apk
+*.aab
+*.wav
+*.mp3
+*.m4a
+build/
+.gradle/
+local.properties
+__pycache__/
+*.pyc
+.DS_Store
